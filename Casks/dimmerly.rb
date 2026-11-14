@@ -1,6 +1,6 @@
 cask "dimmerly" do
-  version "1.4.2"
-  sha256 "171f6f809bc1bfa7b974b5fb54cca21f4ac771f17fe53a8adf349227d5fb6cbb"
+  version "1.5.0"
+  sha256 "5dc3ef04bfce1cb451072d44537a840a7ee8de6b85d0ba58968d2d62ff8d993c"
 
   url "https://github.com/olujicz/Dimmerly/releases/download/v#{version}/Dimmerly-#{version}.dmg"
   name "Dimmerly"
@@ -12,6 +12,7 @@ cask "dimmerly" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sequoia
 
   app "Dimmerly.app"
