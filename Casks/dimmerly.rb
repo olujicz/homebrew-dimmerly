@@ -1,6 +1,6 @@
 cask "dimmerly" do
-  version "1.5.0"
-  sha256 "5dc3ef04bfce1cb451072d44537a840a7ee8de6b85d0ba58968d2d62ff8d993c"
+  version "1.5.1"
+  sha256 "dbc186fca13f4dfdcad5fd64252a30d33832bbe4e3ec4c9b8dd552502a8c6562"
 
   url "https://github.com/olujicz/Dimmerly/releases/download/v#{version}/Dimmerly-#{version}.dmg"
   name "Dimmerly"
